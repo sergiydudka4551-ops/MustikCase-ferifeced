@@ -1,0 +1,10 @@
+name: MustikCases
+version: '1.0'
+main: me.mustik.cases.MustikCases
+api-version: '1.21.11'
+commands:
+  case:
+    description: Кейсы
+    usage: "/case set <donate|riliks|resurse|free|afk> | remove | give <ник> <кейс> <кол-во> | keys"
+  free:
+    description: Ежедневный ключ от фри кейса

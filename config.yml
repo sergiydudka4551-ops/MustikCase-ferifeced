@@ -1,0 +1,22 @@
+# weight - чем больше число, тем чаще выпадает
+# кейс free берёт призы из resurse, кейс afk - из donate, riliks и resurse
+cases:
+  donate:
+    - {weight: 40, icon: COPPER_BLOCK, name: "Copper на 3 дня", command: "rank temp %player% copper 3"}
+    - {weight: 28, icon: IRON_BLOCK, name: "Iron на 3 дня", command: "rank temp %player% iron 3"}
+    - {weight: 17, icon: EMERALD_BLOCK, name: "Emerald на 3 дня", command: "rank temp %player% emerald 3"}
+    - {weight: 10, icon: DIAMOND_BLOCK, name: "Diamond на 3 дня", command: "rank temp %player% diamond 3"}
+    - {weight: 5, icon: AMETHYST_BLOCK, name: "Amethyst на 3 дня", command: "rank temp %player% amethyst 3"}
+  riliks:
+    - {weight: 45, icon: SUNFLOWER, name: "50 рилликов", command: "mstat %player% rilliks +50"}
+    - {weight: 30, icon: SUNFLOWER, name: "100 рилликов", command: "mstat %player% rilliks +100"}
+    - {weight: 17, icon: SUNFLOWER, name: "250 рилликов", command: "mstat %player% rilliks +250"}
+    - {weight: 6, icon: SUNFLOWER, name: "500 рилликов", command: "mstat %player% rilliks +500"}
+    - {weight: 2, icon: SUNFLOWER, name: "1000 рилликов", command: "mstat %player% rilliks +1000"}
+  resurse:
+    - {weight: 30, icon: COPPER_INGOT, name: "Медь x32", item: "COPPER_INGOT:32"}
+    - {weight: 25, icon: IRON_INGOT, name: "Железо x16", item: "IRON_INGOT:16"}
+    - {weight: 18, icon: AMETHYST_SHARD, name: "Осколки аметиста x16", item: "AMETHYST_SHARD:16"}
+    - {weight: 14, icon: EMERALD, name: "Изумруды x8", item: "EMERALD:8"}
+    - {weight: 9, icon: DIAMOND, name: "Алмазы x4", item: "DIAMOND:4"}
+    - {weight: 4, icon: ECHO_SHARD, name: "Осколки эха x2", item: "ECHO_SHARD:2"}
